@@ -2,20 +2,11 @@
 
 ## <a href="./디자인 패턴/디자인 패턴.md">🗺  Gof 디자인 패턴</a>
 ### <a href="./디자인 패턴/1. 생성 패턴/싱글톤 패턴.md">#</a> 싱글톤(Singleton) 패턴</a>
-- <details>
-    <summary>1. 생성 패턴</summary>
-   
-    <div>   
-     <table>
-         <th></th>
-           <tr><td><a href="./디자인 패턴/1. 생성 패턴/싱글톤 패턴.md">#</a> 싱글톤(Singleton) 패턴</a></td></tr>
-           <tr><td><a href="./디자인 패턴/1. 생성 패턴/팩토리 메소드 패턴.md">#</a> 팩토리 메소드(Factory Method) 패턴</td></tr>
-           <tr><td><a href="./디자인 패턴/1. 생성 패턴/추상 팩토리 패턴.md">#</a> 추상 팩토리(Abstract Factory) 패턴</td></tr>
-           <tr><td><a href="./디자인 패턴/1. 생성 패턴/빌더 패턴.md">#</a> 빌더(Builder) 패턴</td></tr>
-           <tr><td><a href="./디자인 패턴/1. 생성 패턴/프로토타입 패턴.md">#</a> 프로토타입(Prototype) 패턴</td></tr>
-       </table>
-    </div>
-  </details>
+- <a href="./디자인 패턴/1. 생성 패턴/싱글톤 패턴.md">#</a> 싱글톤(Singleton) 패턴</a>
+- <a href="./디자인 패턴/1. 생성 패턴/팩토리 메소드 패턴.md">#</a> 팩토리 메소드(Factory Method) 패턴
+- <a href="./디자인 패턴/1. 생성 패턴/추상 팩토리 패턴.md">#</a> 추상 팩토리(Abstract Factory) 패턴
+- <a href="./디자인 패턴/1. 생성 패턴/빌더 패턴.md">#</a> 빌더(Builder) 패턴
+- <a href="./디자인 패턴/1. 생성 패턴/프로토타입 패턴.md">#</a> 프로토타입(Prototype) 패턴
 
 
 - <details>
